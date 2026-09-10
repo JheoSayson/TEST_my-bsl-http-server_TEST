@@ -30,7 +30,7 @@ git clone https://github.com/YOUR-USERNAME/my-bsl-http-server.git
 cd my-bsl-http-server
 
 4. Run the Server
-bzg run src/http.bzg
+bonezegei src//http.bzg
 
 If successful, the terminal will display:
 
