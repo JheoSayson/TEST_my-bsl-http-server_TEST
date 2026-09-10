@@ -23,10 +23,12 @@ Install the Bonezegei Scripting Language interpreter by following the instructio
 
 Open your terminal and run:
 
-bzg install socket
+*bzg install socket
+
 3. Clone the Repository
 git clone https://github.com/YOUR-USERNAME/my-bsl-http-server.git
 cd my-bsl-http-server
+
 4. Run the Server
 bzg run src/http.bzg
 
